@@ -1,0 +1,27 @@
+{
+  "name": "EX4",
+  "version": "1.0.0",
+  "description": "",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "private": true,
+  "dependencies": {
+    "crypto": "^1.0.1",
+    "crypto-js": "^4.2.0",
+    "dotenv": "^17.3.1",
+    "express": "^5.2.1",
+    "joi": "^18.0.2",
+    "jsonwebtoken": "^9.0.3",
+    "lodash": "^4.17.23",
+    "md5": "^2.3.0",
+    "multer": "^2.0.2",
+    "mysql2": "^3.18.2",
+    "nodemailer": "^8.0.1",
+    "sequelize": "^6.37.7",
+    "socket": "^1.1.65",
+    "socket.io": "^4.8.3"
+  }
+}
